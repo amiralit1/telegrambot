@@ -11,3 +11,9 @@ async def main():
     @dp.message(Command("start"))
     async def start_handler(message: types.Message):
         await message.answer("سلام 👋 خوش اومدی")
+
+    @dp.message()
+    async def echo_handler(message: types.Message):
+        await message.answer(message.text)
+
+    
