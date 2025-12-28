@@ -16,4 +16,7 @@ async def main():
     async def echo_handler(message: types.Message):
         await message.answer(message.text)
 
-    
+    await dp.start_polling(bot)
+
+if __name__ == "__main__":
+    asyncio.run(main())
